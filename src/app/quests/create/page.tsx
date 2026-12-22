@@ -232,6 +232,36 @@ async function CreateQuestContent({
   </p>
 </div>
 
+
+        <div>
+          <label
+            htmlFor="difficulty"
+            className="mb-2 block font-medium"
+          >
+            {t("任务难度", "Difficulty")}
+          </label>
+
+          <select
+            id="difficulty"
+            name="difficulty"
+            defaultValue="easy"
+            required
+            className={inputStyle}
+          >
+            <option value="easy">
+              {t("简单（5–15 XP）", "Easy (5–15 XP)")}
+            </option>
+
+            <option value="growth">
+              {t("成长（20–50 XP）", "Growth (20–50 XP)")}
+            </option>
+
+            <option value="epic">
+              {t("史诗（75–150 XP）", "Epic (75–150 XP)")}
+            </option>
+          </select>
+        </div>
+
         <div>
           <label htmlFor="primary" className="mb-2 block font-medium">
             {t("主要属性", "Primary Attribute")}
